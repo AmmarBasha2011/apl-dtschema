@@ -1,20 +1,20 @@
 {
-  "name": "dtschema",
-  "package": "dtschema",
-  "version": "1.0.0",
-  "title": "مكتبة dtschema — مكتبة dtschema للغة APL للغة APL",
-  "description": "مكتبة dtschema للغة APL. كلمات عربية للغة APL تلف حزمة dtschema.",
-  "entry": "dtschema_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dtschema"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dtschema"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dtschema"
+ "name": "dtschema",
+ "package": "dtschema",
+ "version": "1.0.0",
+ "title": "مكتبة dtschema للغة APL",
+ "description": "مكتبة dtschema للغة APL. كلمات عربية للغة APL تلف حزمة dtschema.",
+ "entry": "dtschema_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dtschema"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dtschema"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dtschema"
 }
